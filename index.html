@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markdown → HTML Converter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Syne:wght@400;600;800&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+
+<header>
+  <h1>Raphiki MD<span>→</span> HTML</h1>
+  <p>// real-time markdown converter</p>
+</header>
+
+<div class="workspace">
+
+  <div class="pane">
+    <div class="pane-label">markdown input</div>
+    <textarea id="markdown-input" placeholder="# Heading 1
+## Heading 2
+### Heading 3
+
+**bold text** or __bold text__
+*italic text* or _italic text_
+
+> A blockquote
+
+![alt text](https://example.com/img.jpg)
+[link text](https://example.com)"></textarea>
+  </div>
+
+  <div class="pane">
+    <div class="pane-label">html output</div>
+    <div id="html-output"></div>
+  </div>
+
+  <div class="pane">
+    <div class="pane-label">syntax reference</div>
+    <div class="cheatsheet">
+      <div class="row"><span># heading</span><span>→ &lt;h1&gt;</span></div>
+      <div class="row"><span>## heading</span><span>→ &lt;h2&gt;</span></div>
+      <div class="row"><span>### heading</span><span>→ &lt;h3&gt;</span></div>
+      <div class="row"><span>**bold** / __bold__</span><span>→ &lt;strong&gt;</span></div>
+      <div class="row"><span>*italic* / _italic_</span><span>→ &lt;em&gt;</span></div>
+      <div class="row"><span>![alt](src)</span><span>→ &lt;img&gt;</span></div>
+      <div class="row"><span>[text](url)</span><span>→ &lt;a href&gt;</span></div>
+      <div class="row"><span>&gt; quote</span><span>→ &lt;blockquote&gt;</span></div>
+    </div>
+  </div>
+
+  <div class="pane">
+    <div class="pane-label">live preview</div>
+    <div id="preview"></div>
+  </div>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
